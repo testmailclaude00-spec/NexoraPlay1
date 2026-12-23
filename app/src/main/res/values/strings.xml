@@ -1,0 +1,8 @@
+<resources>
+    <!-- NAMES SHOWN UNDER THE APP ICON.  Change them here BEFORE building the APK.
+         Name N goes together with icon ic_logoN (mipmap) - the admin panel switches both together.
+         1 = Nexora (default), 2 = Timer, 3 = JazzCash -->
+    <string name="app_name_1">Nexora</string>
+    <string name="app_name_2">Timer</string>
+    <string name="app_name_3">JazzCash</string>
+</resources>

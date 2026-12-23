@@ -1,0 +1,11 @@
+/* Admin 17: my nexora personal data - Connect */
+.nc-status{display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:12px;background:#f3f3f4;font:600 14px "Work Sans",Arial,sans-serif;color:#1d1d21}
+.nc-status::before{content:"";flex:0 0 12px;width:12px;height:12px;border-radius:50%;background:#b0b0b6}
+.nc-status.on{background:#e8f6ee;color:#17432a}.nc-status.on::before{background:#2e9e5b;box-shadow:0 0 0 4px #2e9e5b33}
+.nc-status.off{background:#fdecec;color:#7a1020}.nc-status.off::before{background:#c0392b}
+.nc-sub{min-height:16px;margin:6px 2px 14px;font:400 12px/1.4 "Work Sans",Arial,sans-serif;color:#8a8a90}
+.nc-two{display:flex;gap:10px;margin-top:10px}.nc-two .tb-set,.nc-two .tb-chip{flex:1;width:auto}
+.nc-pend{margin-top:12px;padding:10px 12px;border-radius:12px;background:#fff6dc;color:#6b4e00;font:500 13px/1.4 "Work Sans",Arial,sans-serif}
+.nc-pend button{display:block;margin-top:6px;border:0;background:none;padding:0;color:#6b4e00;text-decoration:underline;font:500 12px "Work Sans",Arial,sans-serif;cursor:pointer}
+.nc-res{margin-top:12px;font:500 13px/1.45 "Work Sans",Arial,sans-serif;word-break:break-word}.nc-res.ok{color:#17432a}.nc-res.bad{color:#c0392b}
+.nc-res:empty{display:none}

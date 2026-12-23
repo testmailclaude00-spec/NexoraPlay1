@@ -1,0 +1,7 @@
+/* Extra rules that only apply while the app is in Urdu (right-to-left). Loaded next to styles.rtl.css */
+svg.nx-flip{scale:-1 1}
+/* things that must keep running left-to-right: scrollers measured with scrollLeft, number pads, keyboard */
+.banner-carousel,.svc-pager,.mpin-pad,.qa-pad,.pf-kb,.cal-grid,.banner-dots,#svcDots{direction:ltr}
+.banner-carousel>*,.svc-pager>*{direction:rtl}
+/* amount on the QR amount page keeps "Rs. 12.50" order */
+.qa-amt{direction:ltr;justify-content:flex-end}

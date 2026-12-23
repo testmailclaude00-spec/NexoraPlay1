@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+<style>
+.p{transform-box:view-box;transform-origin:100px 100px}
+.n{animation:n 1.9s cubic-bezier(.45,0,.2,1) infinite}
+.g{animation:g 1.9s cubic-bezier(.45,0,.2,1) infinite}
+.s{animation:s 1.9s ease-in-out infinite;transform-box:view-box;transform-origin:100px 100px}
+@keyframes n{0%{transform:translate(-46px,34px);opacity:0}34%{transform:translate(0,0);opacity:1}72%{transform:translate(0,0);opacity:1}100%{transform:translate(-46px,34px);opacity:0}}
+@keyframes g{0%{transform:translate(46px,-34px);opacity:0}34%{transform:translate(0,0);opacity:1}72%{transform:translate(0,0);opacity:1}100%{transform:translate(46px,-34px);opacity:0}}
+@keyframes s{0%,34%{transform:scale(1)}52%{transform:scale(1.1)}70%,100%{transform:scale(1)}}
+</style>
+<g class="s"><g transform="translate(100 100) scale(.5) translate(-305 -306)">
+<polygon class="p n" fill="#014874" points="327,222 251,222 153,390 211,389 289,253 322,310 350,263"/><polygon class="p g" fill="#72c825" points="457,222 400,222 322,357 289,300 261,348 283,389 361,389"/></g></g></svg>
